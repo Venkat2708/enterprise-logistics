@@ -1,0 +1,13 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.class
+*.jar
+*.war
+*.log
+node_modules/
+dist/
+coverage/
+.env
+.DS_Store
